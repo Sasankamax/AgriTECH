@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="si">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agri Tech — දැනුමෙන් සවිබල ගැන්වුණු ගොවියෙක්</title>
+  <meta name="description" content="Agri Tech is a Sinhala-first agricultural technology portal connecting Sri Lankan farmers with knowledge, digital services, market resources, weather links, crop guidance and modern farming innovation.">
+  <meta name="theme-color" content="#123B25">
+  <meta property="og:title" content="Agri Tech — Sri Lankan Agricultural Technology Portal">
+  <meta property="og:description" content="දැනුමෙන් සවිබල ගැන්වුණු ගොවියෙක් — සාර්ථක අස්වැන්නක්">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23123B25'/%3E%3Cpath d='M18 43c18 2 28-9 28-27-19 0-30 9-28 27Z' fill='%2375B843'/%3E%3Cpath d='M20 42c7-11 15-19 24-25' stroke='%23F5F3E8' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">ප්‍රධාන අන්තර්ගතයට යන්න</a>
+
+  <svg aria-hidden="true" class="svg-sprite">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c9 1 15-5 15-15C10 4 4 10 5 19Z"/><path d="M6.5 17.5C9 12 13 8.5 18 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10 18.5h4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 2.6 4 5.7 4 9s-1.2 6.4-4 9c-2.8-2.6-4-5.7-4-9s1.2-6.4 4-9Z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 1 1 .8-8.9A6 6 0 0 1 19 10.5 3.8 3.8 0 0 1 18 18H7Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M7 16V9M12 16V5M17 16v-5"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8"/><path d="M12 13C12 8 8 6 3 6c0 5 4 7 9 7Z"/><path d="M12 11c0-4 3-6 9-6 0 5-3.8 7-9 6"/></symbol>
+    <symbol id="i-bug" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="11" rx="5"/><path d="M9 7a3 3 0 0 1 6 0M4 10l3 2M20 10l-3 2M4 16l3-1M20 16l-3-1M12 18v3"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="7" rx="2"/><rect x="17" y="13" width="4" height="7" rx="2"/><path d="M19 20a3 3 0 0 1-3 2h-3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m9 4-5 2v14l5-2 6 2 5-2V4l-5 2-6-2Z"/><path d="M9 4v14M15 6v14"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 3s6 6.2 6 11a6 6 0 0 1-12 0c0-4.8 6-11 6-11Z"/></symbol>
+    <symbol id="i-drone" viewBox="0 0 24 24"><rect x="9" y="9" width="6" height="6" rx="1.5"/><path d="M10 10 4 4M14 10l6-6M10 14l-6 6M14 14l6 6"/><circle cx="4" cy="4" r="2"/><circle cx="20" cy="4" r="2"/><circle cx="4" cy="20" r="2"/><circle cx="20" cy="20" r="2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></symbol>
+    <symbol id="i-social" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="m8.7 10.8 6.6-3.6M8.7 13.2l6.6 3.6"/></symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="ප්‍රධාන යාත්‍රණය">
+      <a class="brand" href="#home" aria-label="Agri Tech මුල් පිටුව">
+        <span class="brand-mark"><svg><use href="#i-leaf"/></svg></span>
+        <span class="brand-text">AGRI <strong>TECH</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="අභ්‍යන්තර මෙනුව විවෘත කරන්න" aria-expanded="false" aria-controls="navMenu">
+        <svg class="icon-menu"><use href="#i-menu"/></svg>
+        <svg class="icon-close"><use href="#i-close"/></svg>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link active" href="#home" data-nav>මුල් පිටුව</a></li>
+        <li><a class="nav-link" href="#about" data-nav>අප ගැන</a></li>
+        <li><a class="nav-link" href="#services" data-nav>කෘෂි සේවා</a></li>
+        <li><a class="nav-link" href="#knowledge" data-nav>දැනුම් මධ්‍යස්ථානය</a></li>
+        <li><a class="nav-link" href="#projects" data-nav>ව්‍යාපෘති</a></li>
+        <li><a class="nav-link" href="#contact" data-nav>සම්බන්ධතා</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home" aria-label="Agri Tech introduction">
+      <div class="hero-media" aria-hidden="true">
+        <img id="heroImage" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2200&q=80" alt="" fetchpriority="high" data-fallback="Golden paddy field at sunset">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="floating-leaves" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">SRI LANKAN AGRICULTURAL TECHNOLOGY PORTAL</p>
+        <h1 class="hero-title reveal">AGRI <span>TECH</span></h1>
+        <div class="type-panel reveal" aria-label="Changing agricultural message">
+          <span id="typewriter">දැනුමෙන් සවිබල ගැන්වුණු ගොවියෙක්</span><span class="typing-cursor" aria-hidden="true"></span>
+        </div>
+        <p class="hero-tagline reveal">දැනුමෙන් සවිබල ගැන්වුණු ගොවියෙක් — සාර්ථක අස්වැන්නක්</p>
+        <p class="hero-copy reveal" lang="en">Knowledge, technology and trusted resources for a stronger and more sustainable farming future.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary magnetic" href="#services">
+            <span>EXPLORE AGRICULTURAL SERVICES</span>
+            <svg><use href="#i-arrow"/></svg>
+          </a>
+          <a class="btn btn-secondary magnetic" href="#about">
+            <span>DISCOVER MORE</span>
+          </a>
+        </div>
+        <div class="hero-trust reveal" aria-label="Platform qualities">
+          <span>දැනුම</span><i></i><span>තාක්ෂණය</span><i></i><span>තිරසාරතාව</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="About section වෙත scroll කරන්න">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">ABOUT AGRI TECH</p>
+          <h2 id="about-title">කෘෂිකර්මාන්තයට ඩිජිටල් දැනුම</h2>
+          <p>ගොවිතැනේ සාර්ථකත්වය වෙනුවෙන් අවශ්‍ය දැනුම සහ තොරතුරු එකම ස්ථානයකින්.</p>
+        </div>
+
+        <div class="about-grid">
+          <figure class="about-image reveal">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=1200&q=80" alt="Modern green farmland and agricultural machinery" loading="lazy" data-fallback="Modern green farmland">
+            <figcaption>
+              <span>නවීන ගොවිතැන</span>
+              <strong>දත්ත-ධාවි තීරණ</strong>
+            </figcaption>
+          </figure>
+
+          <div class="about-content reveal">
+            <h3>ගොවියාට අවශ්‍ය තොරතුරු, තාක්ෂණය සහ මාර්ගෝපදේශ — සරලව.</h3>
+            <p class="sinhala-lead">Agri Tech යනු කෘෂිකර්ම දැනුම, ඩිජිටල් සම්පත්, නිල තොරතුරු මාර්ග සහ නවීන ගොවි තාක්ෂණය ගොවි ප්‍රජාව වෙත සමීප කරන තොරතුරු මධ්‍යස්ථානයකි.</p>
+            <p lang="en" class="english-support">Agri Tech is a digital agricultural information platform designed to connect farmers with valuable agricultural resources, technologies and practical knowledge.</p>
+
+            <div class="highlight-grid">
+              <article class="highlight-card">
+                <span class="highlight-icon"><svg><use href="#i-sprout"/></svg></span>
+                <h4>Agricultural Knowledge</h4>
+                <p>වගා චක්‍රයට අදාළ ප්‍රායෝගික සහ සරල දැනුම.</p>
+              </article>
+              <article class="highlight-card">
+                <span class="highlight-icon"><svg><use href="#i-phone"/></svg></span>
+                <h4>Digital Farming Resources</h4>
+                <p>නිල යෙදුම්, වෙබ් සේවා සහ සත්‍යාපිත සබැඳි සොයාගැනීම.</p>
+              </article>
+              <article class="highlight-card">
+                <span class="highlight-icon"><svg><use href="#i-cpu"/></svg></span>
+                <h4>Smart Agricultural Solutions</h4>
+                <p>IoT, නිශ්චිත කෘෂිකර්මය සහ තිරසාර නවෝත්පාදන අවබෝධය.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading light reveal">
+          <p class="section-kicker">AGRICULTURAL DIGITAL SERVICES</p>
+          <h2 id="services-title">කෘෂිකාර්මික ඩිජිටල් සේවා</h2>
+          <p>ගොවිතැනට අවශ්‍ය තොරතුරු සහ සේවාවන් පහසුවෙන් සොයාගන්න.</p>
+        </div>
+
+        <div class="service-toolbar reveal" role="search">
+          <label class="search-field" for="serviceSearch">
+            <svg><use href="#i-search"/></svg>
+            <span class="sr-only">සේවා සෙවීම</span>
+            <input id="serviceSearch" type="search" placeholder="සේවාවක් සොයන්න — උදා: කාලගුණ, වෙළඳපොළ, බෝග..." autocomplete="off">
+          </label>
+          <p class="service-count" id="serviceCount" aria-live="polite">7 සේවා ප්‍රභේද</p>
+        </div>
+
+        <div class="service-grid" id="serviceGrid">
+          <article class="service-card reveal" data-service="gov" data-search="රජයේ යෙදුම් digital apps government agriculture official">
+            <div class="service-top"><span class="service-number">01</span><span class="service-icon"><svg><use href="#i-phone"/></svg></span></div>
+            <h3>රජයේ කෘෂිකාර්මික යෙදුම්</h3>
+            <p>අදාළ රාජ්‍ය ආයතන ලබාදෙන නිල කෘෂිකාර්මික යෙදුම් සහ ඩිජිටල් සේවාවන්ට ප්‍රවේශ වන්න.</p>
+            <ul><li>නිල යෙදුම් සොයාගැනීම</li><li>සත්‍යාපිත බාගත කිරීමේ මාර්ග</li><li>නිල පෝර්ටල් සබැඳි</li></ul>
+            <button class="service-link" type="button" data-open-service="gov">සේවාව විවෘත කරන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="service-card reveal" data-service="websites" data-search="කෘෂිකාර්මික වෙබ් අඩවි websites research universities portals">
+            <div class="service-top"><span class="service-number">02</span><span class="service-icon"><svg><use href="#i-globe"/></svg></span></div>
+            <h3>කෘෂිකාර්මික වෙබ් අඩවි</h3>
+            <p>විශ්වාසදායක කෘෂිකාර්මික වෙබ් අඩවි, පර්යේෂණ සම්පත්, රාජ්‍ය තොරතුරු සහ අධ්‍යාපනික මධ්‍යස්ථාන සොයාගන්න.</p>
+            <ul><li>නිල ආයතනික වෙබ් අඩවි</li><li>පර්යේෂණ සහ දැනුම් මූලාශ්‍ර</li><li>සත්‍යාපිත බාහිර සබැඳි</li></ul>
+            <button class="service-link" type="button" data-open-service="websites">සේවාව විවෘත කරන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="service-card reveal" data-service="weather" data-search="කාලගුණ weather rainfall forecast temperature warnings meteorology">
+            <div class="service-top"><span class="service-number">03</span><span class="service-icon"><svg><use href="#i-cloud"/></svg></span></div>
+            <h3>කාලගුණ තොරතුරු</h3>
+            <p>ගොවි කටයුතු සැලසුම් කිරීමට ප්‍රයෝජනවත් කාලගුණ පූර්ව අනාවැකි සහ දේශගුණ තොරතුරු වෙත ප්‍රවේශ වන්න.</p>
+            <ul><li>වර්ෂාපතන සහ උෂ්ණත්ව මාර්ගෝපදේශ</li><li>කාලගුණ අනතුරු ඇඟවීම්</li><li>නිල කාලගුණ සේවා සබැඳි</li></ul>
+            <button class="service-link" type="button" data-open-service="weather">සේවාව විවෘත කරන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="service-card reveal" data-service="market" data-search="වෙළඳපොළ prices vegetables fruits paddy wholesale market trends">
+            <div class="service-top"><span class="service-number">04</span><span class="service-icon"><svg><use href="#i-chart"/></svg></span></div>
+            <h3>වෙළඳපොළ තොරතුරු</h3>
+            <p>කෘෂිකාර්මික වෙළඳපොළ තත්ත්වයන් තේරුම් ගැනීමට සහ බෝග මිල තොරතුරු සොයාගැනීමට උපකාරී වේ.</p>
+            <ul><li>බෝග කාණ්ඩ සෙවීම</li><li>වෙළඳපොළ මූලාශ්‍ර සබැඳි</li><li>සත්‍යාපිත මිල දත්ත සඳහා මාර්ගෝපදේශ</li></ul>
+            <button class="service-link" type="button" data-open-service="market">සේවාව විවෘත කරන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="service-card reveal" data-service="crops" data-search="බෝග වගා paddy vegetables fruits plantation field crops soil fertilizer irrigation harvest">
+            <div class="service-top"><span class="service-number">05</span><span class="service-icon"><svg><use href="#i-sprout"/></svg></span></div>
+            <h3>බෝග වගා තොරතුරු</h3>
+            <p>බෝග উৎපাদන චක්‍රය පුරා සැලකිය යුතු තීරණ ගැනීමට ප්‍රායෝගික වගා දැනුම ලබාදෙයි.</p>
+            <ul><li>වී, එළවළු, පලතුරු සහ කුළුබඩු</li><li>මැදිරි සහ පස සූදානම</li><li>ජලසම්පාදන සහ අස්වනු කළමනාකරණය</li></ul>
+            <button class="service-link" type="button" data-open-service="crops">සේවාව විවෘත කරන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="service-card reveal" data-service="pests" data-search="පළිබෝධ රෝග pests diseases symptoms IPM biological control prevention">
+            <div class="service-top"><span class="service-number">06</span><span class="service-icon"><svg><use href="#i-bug"/></svg></span></div>
+            <h3>පළිබෝධ හා රෝග තොරතුරු</h3>
+            <p>බෝගවල දකින පොදු පළිබෝධ සහ රෝග හඳුනාගැනීමට සහ කළමනාකරණ මූලධර්ම ඉගෙන ගන්න.</p>
+            <ul><li>ලක්ෂණ සහ ධාරක බෝග</li><li>ඒකාබද්ධ පළිබෝධ කළමනාකරණය</li><li>නිල උපදේශන මාර්ග</li></ul>
+            <button class="service-link" type="button" data-open-service="pests">සේවාව විවෘත කරන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+
+          <article class="service-card reveal" data-service="advisory" data-search="උපදේශන advisory guidance extension officer soil fertilizer irrigation sustainable agriculture">
+            <div class="service-top"><span class="service-number">07</span><span class="service-icon"><svg><use href="#i-headset"/></svg></span></div>
+            <h3>කෘෂිකාර්මික උපදේශන සේවා</h3>
+            <p>විශ්වාසදායක ගොවි මඟපෙන්වීම්, විස්තාරණ සම්පත් සහ අදාළ විෂය විශේෂඥ සහාය සමඟ සම්බන්ධ වන්න.</p>
+            <ul><li>වගා සහ පස කළමනාකරණ මාර්ගෝපදේශ</li><li>පළිබෝධ කළමනාකරණ උපදෙස්</li><li>සත්‍යාපිත සම්බන්ධතා මාර්ග</li></ul>
+            <button class="service-link" type="button" data-open-service="advisory">උපදේශනය ඉල්ලන්න <svg><use href="#i-arrow"/></svg></button>
+          </article>
+        </div>
+
+        <div class="empty-state" id="serviceEmpty" hidden>
+          <span><svg><use href="#i-search"/></svg></span>
+          <h3>සේවාවක් හමු නොවුණා</h3>
+          <p>වෙනත් මූලපදයක් උත්සාහ කරන්න. උදාහරණ: වර්ෂා, වී, පළිබෝධ, වෙළඳපොළ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section knowledge-section" id="knowledge" aria-labelledby="knowledge-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">AGRICULTURAL KNOWLEDGE HUB</p>
+          <h2 id="knowledge-title">කෘෂිකාර්මික දැනුම් මධ්‍යස්ථානය</h2>
+          <p>දැනුම වගා කරමු. සාර්ථකත්වය අස්වැන්න කරමු.</p>
+        </div>
+
+        <div class="knowledge-toolbar reveal">
+          <div class="filter-group" aria-label="ලිපි කාණ්ඩ">
+            <button class="filter-btn active" type="button" data-filter="all">සියල්ල</button>
+            <button class="filter-btn" type="button" data-filter="smart">ස්මාර්ට් ගොවිතැන</button>
+            <button class="filter-btn" type="button" data-filter="soil">පස සෞඛ්‍ය</button>
+            <button class="filter-btn" type="button" data-filter="sustainable">තිරසාරතාව</button>
+            <button class="filter-btn" type="button" data-filter="water">ජලය</button>
+          </div>
+          <label class="search-field compact" for="knowledgeSearch">
+            <svg><use href="#i-search"/></svg>
+            <span class="sr-only">ලිපි සෙවීම</span>
+            <input id="knowledgeSearch" type="search" placeholder="ලිපියක් සොයන්න..." autocomplete="off">
+          </label>
+        </div>
+
+        <div class="knowledge-grid" id="knowledgeGrid">
+          <article class="knowledge-card featured reveal" data-category="smart" data-search="ස්මාර්ට් ගොවිතැන IoT සංවේදක දත්ත නිශ්චිත කෘෂිකර්මය">
+            <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=900&q=80" alt="Agricultural drone flying over a field" loading="lazy" data-fallback="Agricultural drone">
+            <div class="knowledge-body">
+              <span class="article-badge">විශේෂාංගය</span>
+              <h3>ස්මාර්ට් ගොවිතැනෙන් ලැබෙන තීරණාත්මක වාසිය</h3>
+              <p>සංවේදක, නිරීක්ෂණ සහ දත්ත විශ්ලේෂණ භාවිතයෙන් සම්පත් භාවිතය නිශ්චිත කරගන්නා ආකාරය.</p>
+              <button type="button" data-article="smart">තව කියවන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="knowledge-card reveal" data-category="soil" data-search="පස සෞඛ්ය organic matter pH soil testing මූලද්‍රව්‍ය">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80" alt="Healthy crops growing in rich soil" loading="lazy" data-fallback="Healthy crops and soil">
+            <div class="knowledge-body">
+              <span class="article-badge neutral">පස සෞඛ්‍ය</span>
+              <h3>පසේ සෞඛ්‍යය ගොවිතැනේ පදනමයි</h3>
+              <p>පස පරීක්ෂාව, කාබනික ද්‍රව්‍ය සහ සුදුසු පෝෂ්‍ය කළමනාකරණය ගැන මූලික මාර්ගෝපදේශය.</p>
+              <button type="button" data-article="soil">තව කියවන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="knowledge-card reveal" data-category="sustainable" data-search="තිරසාර කෘෂිකර්මය climate smart cover crops crop rotation">
+            <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=900&q=80" alt="Farmer walking through a sustainable crop field" loading="lazy" data-fallback="Sustainable crop field">
+            <div class="knowledge-body">
+              <span class="article-badge neutral">තිරසාරතාව</span>
+              <h3>තිරසාර ගොවිතැනේ මූලික සිද්ධාන්ත</h3>
+              <p>බෝග භ්‍රමණය, ආවරණ බෝග සහ පරිසරයට අඩු බලපෑම් ඇති ක්‍රම භාවිතය.</p>
+              <button type="button" data-article="sustainable">තව කියවන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="knowledge-card reveal" data-category="water" data-search="ජලසම්පාදන irrigation drip water efficient agriculture">
+            <img src="https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=900&q=80" alt="Irrigation system watering crops" loading="lazy" data-fallback="Irrigation system">
+            <div class="knowledge-body">
+              <span class="article-badge neutral">ජල තාක්ෂණය</span>
+              <h3>ජලය කළමනාකරණය කරන නවීන ක්‍රම</h3>
+              <p>ටිප්පර් සින්චනය, ආර්ද්‍රතා නිරීක්ෂණය සහ අඩු ජලයෙන් වැඩි ප්‍රතිඵල.</p>
+              <button type="button" data-article="water">තව කියවන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="knowledge-card reveal" data-category="smart" data-search="drone agriculture digital crop monitoring remote sensing">
+            <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=900&q=80" alt="Modern agricultural technology in a greenhouse" loading="lazy" data-fallback="Smart greenhouse">
+            <div class="knowledge-body">
+              <span class="article-badge neutral">සංවේදක සහ නිරීක්ෂණ</span>
+              <h3>බෝග නිරීක්ෂණය ඩිජිටල් කරමු</h3>
+              <p>ක්ෂේත්‍ර තත්ත්වයන් ඉක්මනින් හඳුනාගැනීමට ඡායාරූප, ඩ්‍රෝන සහ ඩිජිටල් මෙවලම්.</p>
+              <button type="button" data-article="monitoring">තව කියවන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="knowledge-card reveal" data-category="sustainable" data-search="organic farming compost biodiversity natural inputs">
+            <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=900&q=80" alt="Green paddy leaves in a rice field" loading="lazy" data-fallback="Green paddy leaves">
+            <div class="knowledge-body">
+              <span class="article-badge neutral">කාබනික දැනුම</span>
+              <h3>කාබනික ද්‍රව්‍ය භාවිතයේ ප්‍රඥාව</h3>
+              <p>කොම්පෝස්ට්, ජෛව විවිධත්වය සහ ඵලදායිතාව රැකගන්නා පරිසර ක්‍රම.</p>
+              <button type="button" data-article="organic">තව කියවන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state light" id="knowledgeEmpty" hidden>
+          <span><svg><use href="#i-search"/></svg></span>
+          <h3>ලිපියක් හමු නොවුණා</h3>
+          <p>කාණ්ඩය හෝ සෙවුම් මූලපදය වෙනස් කර උත්සාහ කරන්න.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">AGRICULTURAL PROJECT SHOWCASE</p>
+          <h2 id="projects-title">නවීන කෘෂිකාර්මික ව්‍යාපෘති</h2>
+          <p>නවෝත්පාදනය, තිරසාරතාව සහ ඩිජිටල් පරිවර්තනය එකට ගෙන එන ආදර්ශනීය ක්ෂේත්‍ර.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=900&q=80" alt="Smart irrigation over crops" loading="lazy" data-fallback="Smart irrigation">
+            <div class="project-content">
+              <div class="tags"><span>IoT</span><span>Water</span></div>
+              <h3>ස්මාර්ට් ජලසම්පාදන පද්ධති</h3>
+              <p>ආර්ද්‍රතා දත්ත අනුව ජලය නිකුත් කරන ස්වයංක්‍රීය වාරි පහසුකම්.</p>
+              <button type="button" data-project="irrigation">ව්‍යාපෘතිය බලන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=900&q=80" alt="Drone used for precision agriculture" loading="lazy" data-fallback="Precision agriculture drone">
+            <div class="project-content">
+              <div class="tags"><span>GPS</span><span>Data</span></div>
+              <h3>නිශ්චිත කෘෂිකර්මාන්තය</h3>
+              <p>ක්ෂේත්‍ර සිතියම්ගත කිරීම සහ විචල්‍යතා අනුව පොහොර/ජල යෙදවුම් සැලසුම් කිරීම.</p>
+              <button type="button" data-project="precision">ව්‍යාපෘතිය බලන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=900&q=80" alt="Modern greenhouse agriculture" loading="lazy" data-fallback="Modern greenhouse">
+            <div class="project-content">
+              <div class="tags"><span>Climate</span><span>Control</span></div>
+              <h3>නවීන හරිතාගාර ගොවිතැන</h3>
+              <p>පාලිත පරිසරයකින් වැඩි අස්වැන්නක් සහ ස්ථාවර ගුණාත්මකභාවය.</p>
+              <button type="button" data-project="greenhouse">ව්‍යාපෘතිය බලන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Golden paddy cultivation landscape" loading="lazy" data-fallback="Paddy cultivation">
+            <div class="project-content">
+              <div class="tags"><span>Paddy</span><span>Sustainability</span></div>
+              <h3>තිරසාර වී වගාව</h3>
+              <p>පස ආරක්ෂාව, ජල කළමනාකරණය සහ පසු අස්වනු හානි අඩු කිරීම.</p>
+              <button type="button" data-project="paddy">ව්‍යාපෘතිය බලන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?auto=format&fit=crop&w=900&q=80" alt="Connected agricultural technology and sensor network" loading="lazy" data-fallback="Agricultural IoT network">
+            <div class="project-content">
+              <div class="tags"><span>IoT</span><span>Sensors</span></div>
+              <h3>කෘෂිකාර්මික IoT</h3>
+              <p>පස, ජලය සහ කෘෂි ක්ෂේත්‍ර තත්ත්වයන් තත්‍ය කාලීනව නිරීක්ෂණය කිරීම.</p>
+              <button type="button" data-project="iot">ව්‍යාපෘතිය බලන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=900&q=80" alt="Digital technology supporting modern farming" loading="lazy" data-fallback="Digital farming">
+            <div class="project-content">
+              <div class="tags"><span>Mobile</span><span>Cloud</span></div>
+              <h3>ඩිජිටල් ගොවිතැන විසඳුම්</h3>
+              <p>ගොවි තොරතුරු, වෙළඳපොළ සබැඳතා සහ උපදේශන සේවා එකම ඩිජිටල් අත්දැකීමකට.</p>
+              <button type="button" data-project="digital">ව්‍යාපෘතිය බලන්න <svg><use href="#i-arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section smart-section" aria-labelledby="smart-title">
+      <div class="container smart-container reveal">
+        <div class="smart-intro">
+          <p class="section-kicker">SMART AGRICULTURE TECHNOLOGY</p>
+          <h2 id="smart-title">නවීන තාක්ෂණයෙන් කෘෂිකර්මාන්තය ජයගනිමු</h2>
+          <p>අද වගාවට උපකාරී වන යතාර්ථවාදී තාක්ෂණික මාර්ග සහ අනාගත සංවේදක පද්ධති ගැන සරලව හඳුනාගන්න.</p>
+          <a class="btn btn-light" href="#services"><span>Explore Smart Agriculture</span><svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="smart-grid" aria-label="Smart agriculture technologies">
+          <article><span><svg><use href="#i-cpu"/></svg></span><h3>IoT-based Agriculture</h3><p>ක්ෂේත්‍ර දත්ත සංග්‍රහණය සහ දුරස්ථ නිරීක්ෂණය.</p></article>
+          <article><span><svg><use href="#i-droplet"/></svg></span><h3>Automated Irrigation</h3><p>ජල අවශ්‍යතාව අනුව ස්වයංක්‍රීය වාරි පාලනය.</p></article>
+          <article><span><svg><use href="#i-map"/></svg></span><h3>Precision Farming</h3><p>ක්ෂේත්‍ර විචල්‍යතා අනුව නිශ්චිත යෙදවුම් කළමනාකරණය.</p></article>
+          <article><span><svg><use href="#i-drone"/></svg></span><h3>Drone-assisted Agriculture</h3><p>බෝග තත්ත්වය, ක්ෂේත්‍ර සිතියම් සහ නිරීක්ෂණය.</p></article>
+          <article><span><svg><use href="#i-cloud"/></svg></span><h3>Climate Monitoring</h3><p>කාලගුණ තොරතුරු සහ ගොවි කටයුතු සැලසුම් කිරීම.</p></article>
+          <article><span><svg><use href="#i-sun"/></svg></span><h3>Smart Greenhouses</h3><p>උෂ්ණත්වය, ආර්ද්‍රතාව සහ ආලෝකය පාලනය කිරීම.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">WHY AGRI TECH</p>
+          <h2 id="why-title">ගොවියාට අවශ්‍ය ඩිජිටල් සහාය</h2>
+          <p>සරල, විශ්වාසදායක සහ ක්‍රියාත්මක තොරතුරු මාර්ගයක් එකම වේදිකාවකින්.</p>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card reveal"><span><svg><use href="#i-check"/></svg></span><h3>Easy Information Access</h3><p>කෘෂි දැනුම සහ සේවා සඳහා පහසු, ප්‍රමාණවත් සහ සංවෘත ප්‍රවේශයක්.</p></article>
+          <article class="benefit-card reveal"><span><svg><use href="#i-check"/></svg></span><h3>Reliable Resource Discovery</h3><p>නිල මූලාශ්‍ර සහ සත්‍යාපිත බාහිර සබැඳි සඳහා මඟපෙන්වීම.</p></article>
+          <article class="benefit-card reveal"><span><svg><use href="#i-check"/></svg></span><h3>Farmer Knowledge Empowerment</h3><p>ගොවියාට තීරණ ගැනීමේ හැකියාව වැඩි කරන දැනුම් පදනමක්.</p></article>
+          <article class="benefit-card reveal"><span><svg><use href="#i-check"/></svg></span><h3>Modern Technology Awareness</h3><p>ස්මාර්ට් ගොවිතැන, IoT සහ ඩිජිටල් මෙවලම් පිළිබඳ අවබෝධය.</p></article>
+          <article class="benefit-card reveal"><span><svg><use href="#i-check"/></svg></span><h3>Improved Decision-making</h3><p>කාලගුණ, වෙළඳපොළ සහ බෝග තොරතුරු අනුව සැලසුම්කෘත්‍රීය තේරීම්.</p></article>
+          <article class="benefit-card reveal"><span><svg><use href="#i-check"/></svg></span><h3>Sustainable Farming Education</h3><p>පස, ජලය සහ පරිසරය රැකගන්නා ගොවි ක්‍රම ප්‍රවර්ධනය.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-info">
+            <p class="section-kicker light">CONTACT</p>
+            <h2 id="contact-title">අප හා සම්බන්ධ වන්න</h2>
+            <p>කෘෂිකාර්මික දැනුම සහ නව තාක්ෂණය සමඟ ඉදිරියට යමු.</p>
+
+            <div class="contact-note">
+              <span><svg><use href="#i-mail"/></svg></span>
+              <div>
+                <strong>විද්‍යුත් තැපෑල</strong>
+                <p>[සත්‍යාපිත Agri Tech විද්‍යුත් ලිපිනය මෙතැන එක් කරන්න]</p>
+              </div>
+            </div>
+            <div class="contact-note">
+              <span><svg><use href="#i-map"/></svg></span>
+              <div>
+                <strong>සේවා ප්‍රදේශය</strong>
+                <p>ශ්‍රී ලංකාව — [සත්‍යාපිත කාර්යාල ලිපිනය එක් කරන්න]</p>
+              </div>
+            </div>
+            <div class="contact-note">
+              <span><svg><use href="#i-headset"/></svg></span>
+              <div>
+                <strong>උපදේශන සබැඳතා</strong>
+                <p>ගොවි උපදේශන සඳහා අදාළ නිල ආයතනය හෝ ක්ෂේත්‍ර නිලධාරියා හරහා සම්බන්ධ වන්න.</p>
+              </div>
+            </div>
+
+            <div class="social-strip" aria-label="සමාජ මාධ්‍ය — සත්‍යාපිත සබැඳි එක් කළ යුතුය">
+              <span><svg><use href="#i-social"/></svg></span>
+              <p>සමාජ මාධ්‍ය සබැඳි: සත්‍යාපිත Agri Tech මාධ්‍ය පිටුවලින් පසුව එක් කරනු ඇත.</p>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">නම <b aria-hidden="true">*</b></label>
+              <input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="ඔබේ නම">
+              <small class="field-error" id="nameError"></small>
+            </div>
+            <div class="form-row">
+              <label for="email">විද්‍යුත් තැපෑල <b aria-hidden="true">*</b></label>
+              <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+              <small class="field-error" id="emailError"></small>
+            </div>
+            <div class="form-row">
+              <label for="subject">විෂය <b aria-hidden="true">*</b></label>
+              <input id="subject" name="subject" type="text" required minlength="3" placeholder="උදා: වී වගා උපදේශනය">
+              <small class="field-error" id="subjectError"></small>
+            </div>
+            <div class="form-row">
+              <label for="message">පණිවිඩය <b aria-hidden="true">*</b></label>
+              <textarea id="message" name="message" rows="5" required minlength="10" placeholder="ඔබේ ප්‍රශ්නය හෝ අදහස මෙතැන ලියන්න..."></textarea>
+              <small class="field-error" id="messageError"></small>
+            </div>
+            <button class="btn btn-primary submit-btn" type="submit">
+              <span>Send Message</span><svg><use href="#i-arrow"/></svg>
+            </button>
+            <p class="backend-note">සටහන: සත්‍ය පණිවිඩ යැවීම සඳහා backend API හෝ email service configuration අවශ්‍යයි. මෙම form එක frontend validation සහ message preparation සඳහායි.</p>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+              <span><svg><use href="#i-check"/></svg></span>
+              <div><strong>පණිවිඩය සූදානම් කළා!</strong><p id="successText">වලංගු තොරතුරු යුතුකිරීමෙන් පසු සත්‍ය යැවීමට backend හෝ email service එකක් configure කළ යුතුය.</p></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#home"><span class="brand-mark"><svg><use href="#i-leaf"/></svg></span><span class="brand-text">AGRI <strong>TECH</strong></span></a>
+        <p class="footer-tagline">දැනුමෙන් සවිබල ගැන්වුණු ගොවියෙක් — සාර්ථක අස්වැන්නක්</p>
+        <p class="footer-desc">කෘෂිකර්ම දැනුම, ඩිජිටල් සම්පත් සහ නවීන ගොවි තාක්ෂණය ශ්‍රී ලාංකික ගොවි ප්‍රජාව වෙත ගෙන එන තොරතුරු වේදිකාව.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer navigation">
+        <h3>Quick Navigation</h3>
+        <a href="#home">මුල් පිටුව</a>
+        <a href="#about">අප ගැන</a>
+        <a href="#knowledge">දැනුම් මධ්‍යස්ථානය</a>
+        <a href="#projects">ව්‍යාපෘති</a>
+        <a href="#contact">සම්බන්ධතා</a>
+      </nav>
+
+      <div class="footer-col">
+        <h3>කෘෂි සේවා</h3>
+        <button type="button" data-open-service="gov">රාජ්‍ය යෙදුම්</button>
+        <button type="button" data-open-service="weather">කාලගුණ තොරතුරු</button>
+        <button type="button" data-open-service="market">වෙළඳපොළ තොරතුරු</button>
+        <button type="button" data-open-service="crops">බෝග වගා දැනුම</button>
+        <button type="button" data-open-service="advisory">කෘෂි උපදේශන</button>
+      </div>
+
+      <div class="footer-col">
+        <h3>Useful Resources</h3>
+        <a href="https://doa.gov.lk/" target="_blank" rel="noopener noreferrer">Department of Agriculture</a>
+        <a href="https://dad.gov.lk/en" target="_blank" rel="noopener noreferrer">Department of Agrarian Development</a>
+        <a href="https://agrimin.gov.lk/" target="_blank" rel="noopener noreferrer">Ministry of Agriculture</a>
+        <a href="https://meteo.gov.lk/" target="_blank" rel="noopener noreferrer">Department of Meteorology</a>
+        <a href="https://www.cbsl.gov.lk/en/statistics/economic-indicators/price-report" target="_blank" rel="noopener noreferrer">Central Bank Price Report</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Agri Tech. සියලුම හිමිකම් ඇවිරිණි.</p>
+      <p>Resource configuration version: <span id="resourceVersion"></span></p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="appDialog" aria-labelledby="dialogTitle">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div><p class="modal-kicker" id="dialogKicker">AGRI TECH</p><h2 id="dialogTitle">Service details</h2></div>
+        <button class="modal-close" id="dialogClose" type="button" aria-label="Close dialog"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="modal-body" id="dialogBody"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="ඉහළට ආපසු යන්න">
+    <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</body>
+</html>
